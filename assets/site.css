@@ -425,3 +425,16 @@
   .hero-kick .pulse{animation:none;}
 }
 @media(max-width:680px){.art-hero{padding:30px 0 32px;}.prose-wrap{padding-top:30px;}.chart{padding:14px 12px 10px;}.cta-box{padding:24px 18px;}}
+
+/* tables, checklist and hero buttons */
+.hero-cta-row{justify-content:flex-start;margin-top:20px;}
+.hero-cta-row a{text-decoration:none;}
+.tbl{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:12px;background:#fff;}
+.tbl table{width:100%;border-collapse:collapse;font-size:.97rem;min-width:560px;}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--ink-soft);line-height:1.5;}
+.tbl th{background:#e9fbf0;color:var(--jungle);font-weight:700;}
+.tbl tr:last-child td{border-bottom:0;}
+.checkbox-list{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:22px 0;}
+.checkbox-list label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;color:var(--ink);font-size:1.02rem;line-height:1.45;cursor:pointer;}
+.checkbox-list input{width:20px;height:20px;flex:0 0 20px;margin-top:2px;accent-color:#1f9d5c;}
+.checkbox-list output{display:block;margin-top:14px;font-weight:700;color:var(--jungle);}

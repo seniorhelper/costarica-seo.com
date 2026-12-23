@@ -1,16 +1,19 @@
 # Costa Rica SEO
 
-> Costa Rica SEO (costarica-seo.com) helps Costa Rican businesses get found on Google and in AI search (ChatGPT, Claude, Perplexity, Gemini, Google AI Mode), with local SEO, AI search optimization (AIO) and marketing aimed at North American travelers and patients. English site; the Spanish-language site for Costa Rican-owned businesses is agenciaseoencostarica.com.
+> Costa Rica SEO (costarica-seo.com) helps Costa Rican businesses get found on Google and in AI search (ChatGPT, Claude, Perplexity, Gemini, Google AI Mode), with local SEO, AI search optimization (AIO) and marketing aimed at North American travelers and patients. English site for tourism, real estate and clinic businesses with English-speaking customers.
 
 ## Pages
 - [Home](https://costarica-seo.com/): services, how it works, FAQ and a free consultation form
-- [SEO for Costa Rica tourism and hospitality businesses](https://costarica-seo.com/seo-for-costa-rica-tourism-businesses/): hotels, eco-lodges, tours, surf schools, rentals, real estate and clinics serving English-speaking travelers
+- [SEO for Costa Rica tourism and hospitality businesses](https://costarica-seo.com/seo-for-costa-rica-tourism-businesses/): hotels, eco-lodges, tours, surf schools and rentals serving English-speaking travelers
+- [Costa Rica real estate marketing](https://costarica-seo.com/costa-rica-real-estate-marketing/): for agencies and developers selling to foreign buyers, with title, concession and closing-cost questions, region pages and a listing check
+- [Dental and medical tourism marketing](https://costarica-seo.com/dental-medical-tourism-marketing-costa-rica/): service for clinics with US and Canadian patients, covering procedure pages, credentials, claim review and inquiry handling
 - [Guides](https://costarica-seo.com/blog/): research-backed articles, every number linked to its source
 - [Will ChatGPT and Google AI Mode send tourists to your Costa Rica business?](https://costarica-seo.com/blog/ai-search-costa-rica-tourism/): how AI answers choose Costa Rican businesses, with 2025 arrival data and a 30-day checklist
-- [Dental and medical tourism in Costa Rica](https://costarica-seo.com/blog/costa-rica-dental-medical-tourism-marketing/): what foreign patients check before choosing a clinic
+- [How foreign patients choose a clinic in Costa Rica](https://costarica-seo.com/blog/costa-rica-dental-medical-tourism-marketing/): what foreign patients check before choosing a clinic
+- [Privacy policy](https://costarica-seo.com/privacy/)
 
 ## Related sites in Costa Rica
-- [Agencia SEO en Costa Rica](https://agenciaseoencostarica.com/): Spanish-language site
+- [Agencia SEO en Costa Rica](https://agenciaseoencostarica.com/): Spanish-language site for Costa Rican pymes and local clinics
 
 ## Key facts
 - Run by Eye To Ad Media, a digital marketing agency headquartered in Denver, Colorado, in business since 2012
